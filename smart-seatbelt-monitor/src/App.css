@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  background: #334155;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  width: 70%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: orange;
+  font-weight: bold;
+}
+
+.alert {
+  color: red;
+  font-weight: bold;
+}
+
+.safe {
+  color: lightgreen;
+  font-weight: bold;
+}
